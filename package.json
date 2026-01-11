@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "cron": "^2.1.0",
-    "nodemailer": "^6.8.0",
+    "nodemailer": "^7.0.11",
     "tcp-ping-port": "^1.0.1",
     "winston": "^3.8.2"
   }
